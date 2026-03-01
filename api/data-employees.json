@@ -1,0 +1,6 @@
+[{"name": "nana", "role": "manager", "location":"Singapore", "team": "PROP_TEAM_2", "is_allocated_to_flow": "marketmaking_equity"}, 
+{"name": "julien", "role": "manager", "location":"Singapore", "team": "RISK_TEAM_1", "is_allocated_to_flow": "hedge_company_exposure"}, 
+{"name": "lucas", "role": "manager", "location":"Paris", "team": "PROP_TEAM1", "is_allocated_to_flow": "Arbitrage_commodity_spot"},
+{"name": "james", "role": "analyst", "location":"NY", "team": "ANALYST_TEAM_1", "is_allocated_to_flow": "hedge_company_exposure"},
+{"name": "quentin", "role": "analyst", "location":"London", "team": "ANALYST_TEAM_1", "is_allocated_to_flow": "marketmaking_crypto"}
+]

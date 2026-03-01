@@ -1,0 +1,24 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+# 1. Generate Random Daily Returns
+days = 252 # Typical trading days in a year
+mu = 0.0005 # Average daily return (drift)
+sigma = 0.01 # Daily volatility
+
+# Generate random returns based on a normal distribution
+daily_returns = np.random.normal(mu, sigma, days)
+
+# 2. Create the Price Path
+start_price = 150.0
+price_path = start_price * (1 + daily_returns).cumprod()
+
+# 3. Plot it
+plt.figure(figsize=(10, 5))
+plt.plot(price_path, color='#00FF41')
+plt.title("Simulated Stock Price (1 Year)")
+plt.xlabel("Days")
+plt.ylabel("Price ($)")
+plt.grid(True, alpha=0.3)
+plt.show()

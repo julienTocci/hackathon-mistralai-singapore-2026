@@ -1,0 +1,18 @@
+[project]
+name = "interface"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "elevenlabs>=2.37.0",
+    "matplotlib>=3.9.4",
+    "mistralai[realtime]>=1.10.0",
+    "numpy>=2.0.2",
+    "pydub>=0.25.1",
+    "requests>=2.32.5",
+    "scipy>=1.13.1",
+    "sounddevice>=0.5.5",
+    "textual>=8.0.0",
+    "websockets>=15.0.1",
+]
